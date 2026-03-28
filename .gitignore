@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env files
+.env
+
+# FAISS index
+faiss_index/
+
+# Mac
+.DS_Store
+
+# Node (React)
+node_modules/
+build/
